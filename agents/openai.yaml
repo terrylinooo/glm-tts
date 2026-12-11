@@ -1,0 +1,5 @@
+interface:
+  display_name: "GLM-TTS (local)"
+  short_description: "Clone a voice in Chinese or English locally with GLM-TTS"
+policy:
+  allow_implicit_invocation: true
